@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A research note by Mattia Calzavara on two Graffiti.pc conjectures, with exact counterexamples and Lean proofs.">
+<title>Graffiti.pc 184 and 185 · Mattia Calzavara</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top"><a href="#main">Mattia Calzavara</a><nav aria-label="Sections"><a href="#construction">Construction</a><a href="#proof">Verification</a><a href="#references">References</a></nav></div></header>
+<main class="wrap" id="main">
+<p class="meta">Research note &nbsp; / &nbsp; 29 November 2026</p>
+<h1>A common family of counterexamples to Graffiti.pc Conjectures 184 and 185</h1>
+<p class="by">Mattia Calzavara · University of Padova</p>
+<p class="intro">Three outer cliques and six central vertices give an infinite family refuting two lower bounds on spanning-tree leaves and induced bipartite subgraphs.</p>
+<div class="actions"><a class="button" href="Calzavara_Graffiti_pc_184-185_Counterexamples.pdf">Read the paper <span aria-hidden="true">↗</span></a><a href="note.tex">LaTeX source</a><a href="arxiv-source.tar.gz">Source archive</a></div>
+<p class="meta">Preprint · Technical audit completed · Journal peer review pending · <a href="https://doi.org/10.5281/zenodo.24659187">Reserved Zenodo DOI 10.5281/zenodo.24659187</a></p>
+<!-- Zenodo publication pending. -->
+<section><h2>The conjectures</h2><p>For a finite simple connected graph <i>G</i> of order at least two, let <i>H</i> be its square. Write <i>L</i><sub>s</sub> for the maximum number of leaves in a spanning tree of <i>G</i> and <i>b</i> for the maximum order of an induced bipartite subgraph of <i>G</i>.</p>
+<div class="equation"><strong>184</strong><span><i>L</i><sub>s</sub> + <i>b</i> ≥ Δ(<i>H</i>) + 2<span class="mean">d</span><sub>H</sub>(<i>B</i>)</span></div>
+<div class="equation"><strong>185</strong><span><i>L</i><sub>s</sub> + <i>b</i> ≥ Δ(<i>H</i>) + 2<span class="mean">d</span><sub>H</sub>(<i>V</i>)</span></div>
+<p>The mean in 184 starts at a vertex of maximum eccentricity in <i>H</i>. The mean in 185 starts at any vertex. In each case the target ranges over all other vertices, with both orientations counted when eligible.</p></section>
+<section id="construction"><h2>The construction</h2><p>Partition each outer clique into two nonempty parts. Each part attaches to its own vertex of the central clique. In the square, every central vertex becomes universal. Vertices in different outer cliques stay at distance two.</p>
+<figure><img src="construction.svg" width="640" height="174" alt="Three outer cliques each split into parts U and W. Each part is joined to a different one of six vertices in a central clique."><figcaption>Each outlined box is a clique. Each line joins a central vertex to a whole part of its outer clique.</figcaption></figure>
+<p>For three outer cliques of equal size <i>s</i>, Conjecture 184 fails precisely for <i>s</i> ≥ 6 and Conjecture 185 for <i>s</i> ≥ 12. At <i>s</i> = 12 each of the 36 peripheral vertices sees 17 vertices at distance one and 24 at distance two, giving the peripheral mean 65/41.</p>
+<table><caption>Exact margins, left side minus right side</caption><thead><tr><th scope="col">Order</th><th scope="col">Attachment</th><th scope="col">184</th><th scope="col">185</th></tr></thead><tbody>
+<tr><th scope="row">42</th><td>Two ports</td><td>−7/41</td><td>−1/287</td></tr>
+<tr><th scope="row">22</th><td>Two ports</td><td>−1/84</td><td>61/231</td></tr>
+<tr><th scope="row">20</th><td>One bridge</td><td>−23/361</td><td>−1/95</td></tr>
+<tr><th scope="row">17</th><td>One bridge</td><td>−1/64</td><td>3/68</td></tr></tbody></table>
+<p>The bridge variant attaches the first outer clique by one edge. The global minimum orders remain open.</p></section>
+<section id="proof"><h2>Formal proof and reproduction</h2><p>Lean 4.36.0 proves both universal statements false on the 42-vertex graph. The formal adjacency agrees with all 249 listed edges. A fresh Lean kernel replay succeeded, and Nanoda checked 4,001 declarations. The smaller examples have mathematical proofs and exact Python certificates.</p>
+<p>From the repository root, run <code>./verify.sh</code> with the pinned Lean release and Python 3. The README documents the optional bounded searches.</p>
+<div class="actions"><a href="verification.txt">Kernel and Nanoda transcript</a><a href="certificates.json">Exact certificates</a><a href="https://github.com/MattiaCalzavara/graffiti-pc-184-185-proof">GitHub repository (planned)</a></div></section>
+<section id="references"><h2>References and related work</h2><ul><li>Ermelinda DeLaViña, <a href="https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/">Written on the Wall II, entries 184–185</a>.</li><li>DeLaViña and Waller, <a href="https://www.combinatorics.org/ojs/index.php/eljc/article/view/v15i1r33">Spanning trees with many leaves and average distance</a> (2008).</li><li>Kuber Mehta, <a href="https://github.com/Kuberwastaken/c5-k4/blob/main/results/expansion/wowii_173_wall.md">the diameter-two case</a> (2026).</li><li>Previous projects by the author: <a href="https://github.com/MattiaCalzavara/Graffiti.pc-183-proof">Graffiti.pc 183</a> and <a href="https://github.com/MattiaCalzavara/gaetz-gao-conjecture-proof">the Gaetz–Gao conjecture</a>.</li></ul></section>
+<section><h2>AI disclosure</h2><p>The author supplied the peripheral average for 184. OpenAI Codex assisted with the mathematical investigation, counterexample discovery, proofs, Lean formalization, computational experiments, literature search and preparation of the paper and figures. Journal peer review is pending.</p></section>
+</main></body></html>

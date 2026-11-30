@@ -1,0 +1,25 @@
+29 November 2026 · Verification of the GitHub Pages link targets
+
+The local HTTP log in verification.txt records GET / and all seven local resource requests. Each returned HTTP 200 with exactly the expected bytes. All internal fragment IDs resolved. A separate release check validated the Markdown paths and line references. A strict loopback TCP attempt returned EPERM on bind in this environment. The successful HTTP exchange used the Python static file handler and local connected stream sockets. CI also runs the strict TCP check.
+
+All six outbound Pages destinations were inspected:
+
+1. Official catalogue: the UHD index was retrieved through the web index at the new canonical URL. The final PDF's embedded catalogue hyperlink, the README and the HTML use the same destination.
+   https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/
+2. DeLaViña and Waller: the primary journal article page was retrieved and its title matched.
+   https://www.combinatorics.org/ojs/index.php/eljc/article/view/v15i1r33
+3. Mehta: the cited research note was retrieved from its repository.
+   https://github.com/Kuberwastaken/c5-k4/blob/main/results/expansion/wowii_173_wall.md
+4. Graffiti.pc 183: the URL matched the configured origin of the existing local project. The web interface returned a cache miss; live reachability is unconfirmed.
+   https://github.com/MattiaCalzavara/Graffiti.pc-183-proof
+5. Gaetz–Gao: the URL matched the configured origin of the existing local project. The web interface returned a cache miss; live reachability is unconfirmed.
+   https://github.com/MattiaCalzavara/gaetz-gao-conjecture-proof
+6. Joint repository: the account and slug match the proposed release. The page labels the link as planned. Live reachability is unconfirmed and the author controls publication.
+   https://github.com/MattiaCalzavara/graffiti-pc-184-185-proof
+
+30 November 2026 · Reserved DOI metadata change
+The seventh outbound target is https://doi.org/10.5281/zenodo.24659187.
+Zenodo publication is pending. The resolver did not return a public record in the external check.
+The README badge is a local SVG, independent of a badge server. Its link and the visible Pages link use the same resolver URL as preferred-citation.doi.
+The three scholarly resources were retrieved. The three GitHub project URLs remained unconfirmed through the web interface.
+The updated HTML and all seven linked local resources passed HTTP body checks and all internal anchors resolved. TCP binding was denied; the transport was a local socket pair. Chromium aborted at startup for both requested viewport sizes, so visual rendering was not verified.

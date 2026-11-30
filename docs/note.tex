@@ -1,0 +1,193 @@
+\documentclass[11pt,a4paper]{article}
+% Omit generated timestamps and path-dependent trailer IDs for reproducible PDF output.
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,booktabs,tabularx}
+\usepackage[margin=25mm,top=23mm,bottom=24mm]{geometry}
+\usepackage{tikz}
+\usepackage{xcolor,hyperref}
+\definecolor{ink}{HTML}{18364A}
+\definecolor{bluegate}{HTML}{135B78}
+\definecolor{rustgate}{HTML}{964425}
+\hypersetup{colorlinks=true,citecolor=bluegate,linkcolor=bluegate,urlcolor=bluegate,
+ pdftitle={A common family of counterexamples to Graffiti.pc Conjectures 184 and 185},
+ pdfauthor={Mattia Calzavara}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\Ls}{L_{\mathrm s}}
+\newcommand{\av}{\overline d}
+\newcommand{\gam}{\gamma_{\mathrm c}}
+\newcommand{\MG}{M_{184}}
+\newcommand{\MH}{M_{185}}
+\newcommand{\bin}[1]{\binom{#1}{2}}
+\newcommand{\NN}{\mathcal N}
+\DeclareMathOperator{\ecc}{ecc}
+\DeclareMathOperator{\rad}{rad}
+\DeclareMathOperator{\diam}{diam}
+\setlength{\parindent}{1em}
+\title{\vspace{-1.4em}A common family of counterexamples to\\ Graffiti.pc Conjectures 184 and 185}
+\author{Mattia Calzavara\\[2pt]\small University of Padova}
+\date{29 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Two conjectures of Graffiti.pc bound a sum of spanning-tree and induced-subgraph invariants using distances in the square of a graph. We construct a clique with three outer cliques of order $s$. The first inequality fails exactly for $s\ge6$ and the second exactly for $s\ge12$. At $s=12$ the respective margins are $-7/41$ and $-1/287$. A modification with one bridge gives a common counterexample on 20 vertices and a counterexample to the first inequality on 17 vertices. Lean and Nanoda verify the two refutations using the 42-vertex graph.
+\end{abstract}
+\section{The two inequalities}
+Let $G$ be a finite simple connected graph of order $n\ge2$. Its square $H=G^2$ joins distinct vertices at distance at most two in $G$. Write $\Ls(G)$ for the maximum number of leaves in a spanning tree, $b(G)$ for the maximum order of an induced bipartite subgraph, and $B(H)$ for the vertices of maximum eccentricity in $H$. For $\varnothing\ne U\subseteq V(H)$ put
+\[
+ \av_H(U)=\frac{\sum_{u\in U}\sum_{v\in V(H),\,v\ne u} d_H(u,v)}{|U|(n-1)} .
+\]
+The two entries in DeLaVi\~na's \emph{Written on the Wall II}, announced on 8 August 2005, assert respectively~\cite[pp.~107--108]{catalog}
+\begin{align}
+ \Ls(G)+b(G)&\ge\Delta(H)+2\av_H(B(H)), \tag{184}\\
+ \Ls(G)+b(G)&\ge\Delta(H)+2\av_H(V(H)). \tag{185}
+\end{align}
+The catalogue specifies positive distances for (184). Two distinct peripheral vertices therefore contribute both orientations. In (185), averaging over unordered pairs gives the same value. We write $M_j$ for the left side minus the right side of bound $j$.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,scale=1.24,transform shape,font=\small]
+\filldraw[rounded corners=6pt,fill=blue!4,draw=ink] (-4.65,-.48) rectangle (4.65,.30);
+\node[font=\scriptsize,text=ink] at (0,-.29) {central clique $K_6$};
+\foreach \z/\i in {-3/1,0/2,3/3}{
+ \begin{scope}[xshift=\z cm]
+ \draw[rounded corners=5pt,draw=ink,fill=black!2] (-1.25,1.05) rectangle (1.25,2.04);
+ \node at (0,1.80) {$A_{\i}=K_{s_{\i}}$};
+ \node[draw=bluegate,rounded corners=2pt,fill=blue!6,minimum width=.85cm,inner sep=2pt] (u\i) at (-.63,1.35) {$U_{\i}$};
+ \node[draw=rustgate,rounded corners=2pt,fill=orange!10,minimum width=.85cm,inner sep=2pt] (w\i) at (.63,1.35) {$W_{\i}$};
+ \draw[bluegate,line width=.9pt] (-.63,.12) -- (u\i.south);
+ \draw[rustgate,densely dashed,line width=.95pt] (.63,.12) -- (w\i.south);
+ \fill[bluegate] (-.63,.11) circle (2pt);
+ \fill[rustgate] (.63,.11) circle (2pt);
+ \node[anchor=east,inner sep=2pt] at (-.68,.09) {$x_{\i}$};
+ \node[anchor=west,inner sep=2pt] at (.68,.09) {$y_{\i}$};
+ \end{scope}}
+\end{tikzpicture}
+\end{center}
+\noindent\small\textbf{Figure 1.} Each large box is a clique. Each line joins its labelled vertex to every vertex of the corresponding part. The lines shown specify all edges between boxes.\normalsize
+
+\newpage
+\section{The family and its invariants}
+For $r\ge2$ take a central clique $C=\{x_i,y_i:1\le i\le r\}$ and disjoint cliques $A_i$ of order $s_i\ge2$. Split $A_i=U_i\sqcup W_i$ into two nonempty parts. Join $x_i$ to $U_i$ and $y_i$ to $W_i$ as in Figure 1. Put
+\[
+ S=\sum_i s_i,\qquad n=2r+S,\qquad N=\bin n,\qquad F=\sum_{i<j}s_i s_j .
+\]
+\begin{lemma}\label{lem:opt}
+The connected domination number is $\gam(G)=2r$, the maximum leaf number is $\Ls(G)=n-2r$, and $b(G)=2r+2$.
+\end{lemma}
+\begin{proof}
+Any connected dominating set $D$ has a vertex outside each $A_i\cup\{x_i,y_i\}$, since it must dominate another satellite. If $D$ misses $A_i$, domination requires both $x_i$ and $y_i$. If $D$ meets $A_i$, connectedness requires at least one of its ports $x_i,y_i$. The $r$ disjoint blocks thus require at least $2r$ vertices. All ports together form a connected dominating set.
+
+For $n\ge3$ the nonleaves of a spanning tree form a connected dominating set. Conversely, take a tree on a minimum connected dominating set and attach each remaining vertex by one edge. These two constructions give $\Ls=n-\gam$. A bipartite induced subgraph takes at most two vertices from each of the $r+1$ cliques. In $A_1$ take $u\in U_1$ and $w\in W_1$. The vertices $x_1,u,w,y_1$ induce a four-cycle. Taking two vertices from each other satellite adds $r-1$ isolated edges and attains the bound.
+\end{proof}
+
+For any connected graph, $d_{G^2}(u,v)=\lceil d_G(u,v)/2\rceil$. Group the edges of a shortest $G$-path into consecutive pairs for the upper bound. Expanding each edge of a shortest $G^2$-path to at most two edges of $G$ gives the reverse bound.
+
+Every central vertex is universal in $H$. Pairs in different satellites have distance three in $G$, since their ports are distinct and adjacent. All remaining pairs have distance at most two in $G$. Hence $\rad(H)=1$, $\diam(H)=2$ and $B(H)=\bigcup_i A_i$. A vertex of $A_i$ has $2r+s_i-1$ neighbors and $S-s_i$ vertices at distance two in $H$. Writing $W(H)$ for the sum of unordered pair distances, we obtain
+\begin{align*}
+ \Delta(H)&=n-1, &W(H)&=N+F,\\
+ \av_H(B(H))&=1+\frac{2F}{S(n-1)},&
+ \av_H(V(H))&=1+\frac{2F}{n(n-1)} .
+\end{align*}
+Indeed each of the $F$ distant pairs has both ends in the periphery. Since $\Ls+b=n+2$, the two margins are
+\begin{equation}\label{eq:margin}
+ \MG=1-\frac{4F}{S(n-1)},\qquad \MH=1-\frac{4F}{n(n-1)} .
+\end{equation}
+These formulas hold for every choice of nonempty parts.
+
+\begin{theorem}\label{th:main}
+For three satellites of common order $s\ge2$, (184) fails precisely for $s\ge6$ and (185) precisely for $s\ge12$.
+\end{theorem}
+\begin{proof}
+Here $n=3s+6$ and $F=3s^2$. Substitution gives
+\[
+ \MG=\frac{5-s}{3s+5},\qquad \MH=\frac{-3s^2+33s+30}{(3s+6)(3s+5)} .
+\]
+The first vanishes at $5$ and equals $-1/23$ at $6$ (order 24). The second numerator is $-3s(s-11)+30$, positive through $s=11$, negative at $12$, and strictly decreasing thereafter.
+\end{proof}
+
+\newpage
+\section{Exact witnesses and smaller orders}
+For three satellites of the same order $s$, $\Ls=3s$, $b=8$ and $\Delta(H)=3s+5$. In $G$, the outer degree is $s$, and a port serving $t$ vertices has degree $5+t$. With $m=15+3(\bin s+s)$ the numbers of unordered pairs at distances $1,2,3$ are $m,N-m-3s^2,3s^2$. In $H$ they are $N-3s^2,3s^2$ at distances $1,2$. In this equal-order case each peripheral vertex has transmission $(s+5)+2(2s)=5s+5$.
+
+For unequal satellites the row sums depend on the satellite. At sizes $(5,5,6)$ they are $32,32,31$, respectively, by the distance counts in Section 2.
+
+For $s=12$, split each satellite $6+6$. Then $n=42$, $m=249$, $\Ls=36$, $b=8$ and $\Delta(H)=41$. Exactly 36 rows of the distance matrix have 17 ones and 24 twos. The other six rows have 41 ones. Thus
+\[
+ \av_H(B(H))=\frac{17+2\cdot24}{41}=\frac{65}{41},\qquad
+ \av_H(V(H))=\frac{6\cdot41+36\cdot65}{42\cdot41}=\frac{431}{287}.
+\]
+The proposed lower bounds are $41+130/41$ and $41+862/287$, against a left side of $44$. The integer comparisons after clearing the ordered denominators are $4428<4680$ and $5166<5172$, respectively.
+
+\paragraph{A modification with one bridge.}
+Replace $x_1,y_1$ by a single central vertex $z$ and attach $A_1$ to $z$ by a single edge $zt$, $t\in A_1$. Keep the other ports and satellites. Now $n=S+2r-1$. Every connected dominating set contains both endpoints of the bridge, since removing either separates two nonempty parts of the graph. The argument of Lemma~\ref{lem:opt} still applies at the other satellites. All ports together with $t$ attain $\gam=2r$. Making the four-cycle in $A_2$ and taking a pair from every other satellite still gives $b=2r+2$.
+
+Only $z$ is universal in the square. The vertices of $A_1\setminus\{t\}$ have distance three in $G$ to each of the other $2r-2$ ports. Together with the pairs in different satellites, these are precisely the pairs at distance greater than two in $G$. Each has distance two in $H$ via $z$. Thus, with $a=s_1$ and $F'=F+(2r-2)(a-1)$,
+\[
+ |B(H)|=n-1,\qquad \MG=1-\frac{4F'}{(n-1)^2},\qquad
+ \MH=1-\frac{4F'}{n(n-1)}.
+\]
+
+\begin{center}\small
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Attachment & Satellite sizes & $n$ & $\Ls$ & $b$ & $M_{184}$ & $M_{185}$\\
+\midrule
+Two ports each & $(12,12,12)$ & 42 & 36 & 8 & $-7/41$ & $-1/287$\\
+Two ports each & $(5,5,6)$ & 22 & 16 & 8 & $-1/84$ & $61/231$\\
+One bridge & $(6,3,3)$ & 17 & 11 & 8 & $-1/64$ & $3/68$\\
+One bridge & $(7,4,4)$ & 20 & 14 & 8 & $-23/361$ & $-1/95$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{center}
+\begin{tikzpicture}[font=\small]
+ \filldraw[rounded corners=4pt,draw=ink,fill=blue!4] (-4.45,-.22) rectangle (4.45,.26);
+ \node at (-1.58,.01) {$K_5$};
+ \draw[rounded corners=4pt,draw=ink,fill=black!2] (-4.05,.79) rectangle (-2.05,1.42);
+ \node at (-3.03,1.23) {$A_1=K_7$};
+ \draw[ink,line width=1.25pt] (-3.05,.03) -- (-3.05,.92);
+ \fill[ink] (-3.05,.03) circle (2pt) (-3.05,.92) circle (2pt);
+ \node[anchor=west] at (-3.03,.93) {$t$}; \node[anchor=west] at (-3.02,.03) {$z$};
+ \foreach \ctr/\i in {0/2,3/3}{
+   \begin{scope}[shift={(\ctr,0)}]
+   \filldraw[rounded corners=4pt,draw=ink,fill=black!2] (-1.02,.79) rectangle (1.02,1.42);
+   \node at (0,1.22) {$A_{\i}=K_4$};
+   \node[font=\scriptsize,text=bluegate] at (-.49,.94) {$U_{\i}$};
+   \node[font=\scriptsize,text=rustgate] at (.49,.94) {$W_{\i}$};
+   \draw[bluegate,line width=.85pt] (-.49,.03)--(-.49,.80);
+   \draw[rustgate,densely dashed,line width=.85pt] (.49,.03)--(.49,.80);
+   \fill[bluegate] (-.49,.03) circle (2pt); \fill[rustgate] (.49,.03) circle (2pt);
+   \node[anchor=east,inner sep=2pt] at (-.52,.03) {$x_{\i}$};
+   \node[anchor=west,inner sep=2pt] at (.52,.03) {$y_{\i}$};
+   \end{scope}}
+\end{tikzpicture}
+\end{center}
+\noindent\small\textbf{Figure 2.} The 20-vertex witness. The edge $zt$ is the only edge leaving $K_7$. Each of the four remaining ports serves two vertices, as in Figure 1.\normalsize
+
+\paragraph{Scope of the size search.}
+For fixed $n,r$, moving one vertex from a larger to a smaller satellite increases $F$ if their sizes differ by at least two, since $2F=S^2-\sum s_i^2$. For the bridge variant, fix $a$ and balance the other sizes. For each $n$, it therefore suffices to try $2\le r\le\lfloor(n+e)/4\rfloor$ with $e=0$ or $1$ respectively, and each feasible $a$ in the bridge case. Exact enumeration gives first orders $(22,42)$ for the original class and $(17,20)$ for the variant, in the order (184), (185). Separately, a census of all 12\,112 connected simple graphs of orders two through eight found no violation. Global minimum orders remain undetermined.
+
+\newpage
+\section{Verification and provenance}
+The formalization uses labelled finite simple graphs on $\mathrm{Fin}\,n$. Every finite graph of order $n$ admits such a labelling. Its two universal statements assume only $n\ge2$ and connectedness. The square relation uses walks of at most two edges and excludes loops. Distance is least walk length. The periphery consists of the vertices whose maximum row distance is greatest. Rows include a zero diagonal term in the sum and exclude that term from the denominator.
+
+For the 42-vertex witness, Lean constructs the graph, proves the two extremal invariants by bounding all spanning trees and induced bipartitions, and proves the square distance function. Its 249 edges agree with the supplied edge list. The formal peripheral and all-vertex sums are 2340 and 2586. After multiplying by the positive denominators, the kernel proves both negations, named \texttt{Common184185.refute184} and \texttt{Common184185.refute185}.
+
+\paragraph{Computational certificates.} An independent Python verifier reads the edge lists, constructs the square and compares breadth-first distances with the ceiling formula on every pair. For order 42 it excludes all 974\,981 nonempty vertex subsets of order below six as connected dominating sets. A four-clique partition and two explicit independent sets certify $b=8$. For orders 17, 20 and 22 it computes both optima by subset search. The proofs for the parametric families are given in Sections 2 and 3. The formal kernel check covers the common witness of order 42.
+
+\paragraph{Reproduction.} Run \texttt{./verify.sh} in the accompanying repository for the Lean build, fresh kernel replay, Nanoda check and exact graph certificates. Lean 4.36.0 uses only its standard library. Both theorems depend on \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. Nanoda accepted all 4\,001 exported declarations. The README gives commands for the bounded searches.
+
+\paragraph{Prior work.} DeLaVi\~na and Waller proved $\Ls+b\ge n+1$~\cite[Theorem~4]{dw}. Mehta observed that for diameter at most two the square is complete, so both conjectures follow immediately~\cite{mehta}. Our original graphs have diameter three. Searches of the literature, Mehta's repositories and the DeepMind collection~\cite{dm} located no earlier refutation of either target. Priority remains undetermined.
+
+\paragraph{AI disclosure and acknowledgments.} The author supplied the peripheral average $65/41$ and its consequence for (184). OpenAI Codex assisted with the mathematical investigation, discovery of the constructions, development of the proofs, Lean formalization, computational experiments, literature search and preparation of the manuscript and figures. Lean and Nanoda checked the formal derivations. The problems originate in Ermelinda DeLaVi\~na's catalogue. An independent technical audit checked the two statements and the four certificates. Journal peer review is pending.
+
+\begin{thebibliography}{9}\footnotesize\setlength{\itemsep}{1pt}
+\bibitem{catalog} E.~DeLaVi\~na, \emph{Written on the Wall II: Conjectures of Graffiti.pc}, University of Houston--Downtown, entries 184--185. \href{https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/}{Official catalogue} (printed edition, pp.~107--108).
+\bibitem{dw} E.~DeLaVi\~na and B.~Waller, Spanning trees with many leaves and average distance, \emph{Electron. J. Combin.} \textbf{15} (2008), R33. \href{https://doi.org/10.37236/757}{doi:10.37236/757}.
+\bibitem{mehta} K.~Mehta, \emph{Why the diameter-two $L_s+b$ common wall cannot be crossed}, 12 August 2026. \href{https://github.com/Kuberwastaken/c5-k4/blob/main/results/expansion/wowii_173_wall.md}{Research note}.
+\bibitem{dm} Google DeepMind, \emph{Formal Conjectures}, \href{https://github.com/google-deepmind/formal-conjectures/tree/main/FormalConjectures/WrittenOnTheWallII}{WrittenOnTheWallII directory}.
+\end{thebibliography}
+\end{document}

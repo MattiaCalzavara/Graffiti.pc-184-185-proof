@@ -1,0 +1,170 @@
+Graffiti.pc 184 and 185 in Written on the Wall II
+Source, originality and catalogue audit · 27 November 2026
+
+RESULT AND SCOPE
+
+The two universal inequalities have explicit mathematical counterexamples.
+The accompanying preprint gives the proofs. The two Lean theorems each refute
+one catalogue inequality on the same 42-vertex graph. Priority remains
+undetermined. Searches cover public indexed material and the snapshots
+specified below. They cannot establish the absence of earlier work.
+
+1. Catalogue and interpretation
+
+Ermelinda DeLaViña's UHD catalogue, updated 5 November and printed
+6 November 2026, starts 184 on printed page 107. Its definitions continue
+onto page 108, where 185 also appears. Both entries are marked open and
+dated 8 August 2005. Each concerns finite simple connected graphs of
+order at least two. The left side is the maximum number of leaves in a
+spanning tree of G plus the maximum order of an induced bipartite subgraph
+of G. The maximum degree on the right is that of G squared.
+https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=107
+
+Definition 25 selects all positive distances in the square from a vertex
+of maximum eccentricity to any vertex. Thus the denominator for 184 is
+|B|(n-1). Definition 24 uses distinct pairs throughout the graph for
+185. The ordered and unordered conventions give the same average there.
+For 184 both orientations of a pair within B contribute. Using the
+distance within the induced graph on B would give a different statistic.
+https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=108
+
+A second reading used the UHD catalogue application's conjecture and
+comment tables, from local cached copies of the files served to the app.
+The app script identifies the two JSON endpoints. Both entries in the
+table have open status, the same formulas as the PDF, and the comments
+contain just the announcement date. The table has 526 entries, 165
+marked open. The results/catalogue-source.json file records the open IDs,
+selected metadata and SHA-256 digests of the two full snapshot files.
+https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/
+https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/conjectures.json
+https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/comments.json
+
+2. Mathematical literature and public computational work
+
+DeLaViña and Waller, Spanning Trees with Many Leaves and Average Distance,
+Electronic Journal of Combinatorics 15 (2008), R33, Theorem 4, prove
+L_s+b >= n+1. If G has diameter at most two its square is complete,
+so both proposed right sides equal n+1. The original counterexamples
+here have diameter three and the bridge modification has diameter four.
+https://doi.org/10.37236/757
+https://www.combinatorics.org/ojs/index.php/eljc/article/download/v15i1r33/pdf/
+
+Kuber Mehta's c5-k4 README explicitly groups 183, 184 and 185 with
+equality 21=21 on C5[K4]. His 12 August 2026 note derives the diameter-two
+restriction from the 2008 theorem. We independently generated C5[K4],
+enumerated its two optima, and obtained L_s=17, b=4, Delta(G^2)=19 and
+both margins zero. This is a prior result about both target statements.
+https://github.com/Kuberwastaken/c5-k4
+https://github.com/Kuberwastaken/c5-k4/blob/main/results/expansion/wowii_173_wall.md
+
+We examined the repository README, the above note, and the paths in
+the complete recursive Git tree e2cee93231eefb91c41e35450f7eeb19fd9c8c75
+(4,066 paths). The tree includes work on 172, 176, 181, 183 and 186,
+and unrelated files with the numbers 184 or 185. No dedicated refutation
+of II.184 or II.185 was identified. Mehta reported triangles joined by
+a path for 172 and 176. We regenerated these graphs D_l for lengths
+5 through 12 and found strictly positive margins for both target
+inequalities on all eight. For D_7 the margins are 37/11 and 145/33.
+The computation and its full output accompany this audit.
+https://github.com/Kuberwastaken/c5-k4/tree/e2cee93231eefb91c41e35450f7eeb19fd9c8c75
+https://github.com/Kuberwastaken/c5-k4/blob/main/results/expansion/wowii_176_disproof.md
+
+We also inspected Mehta's public repository profile and formal-conjectures
+fork, and searched for the target declarations and submissions. The fork
+confirms the upstream relationship. Its complete branch listing was
+unavailable through the search interface.
+https://github.com/Kuberwastaken?tab=repositories
+https://github.com/Kuberwastaken/formal-conjectures
+
+The README links another Mehta repository, breakthroughmaxxing, and
+names its 04-wowii directory. Following the repository link returned
+HTTP 404. Its contents and any unindexed branches or unpublished
+computations remain unverified.
+https://github.com/Kuberwastaken/breakthroughmaxxing
+
+Google DeepMind's public FormalConjectures/WrittenOnTheWallII directory
+listing was inspected, including the entries in the numerical region
+of interest. The listing available to the search interface was indexed
+approximately two months before this audit. Targeted searches of indexed
+issues and pull requests for 184, 185, both GraphConjecture names and
+the formulas found no matching theorem or disproof. A second index
+links 63 problem files to Git revision d8d031d4998c78575159ccab9a7a9e95ce043883
+and lists neither target. The latter index is a secondary inventory.
+A direct live GitHub API tree and the pinned tree page could not be
+retrieved in this run. The result is bounded to the material inspected.
+https://github.com/google-deepmind/formal-conjectures/tree/main/FormalConjectures/WrittenOnTheWallII
+https://trough.jackmccarthy.org/roadmap/formal-conjectures/written-on-the-wall-ii/index.html
+
+Searches combined “Written on the Wall II”, “Graffiti.pc”, “WOWII”,
+“184”, “185”, “counterexample”, “periphery”, “square”, “maximum leaves”,
+“bipartite number”, “distavg” and the filenames wow2_184, wowii_185 and
+GraphConjecture184/185. We also examined indexed arXiv, Zenodo, GitHub
+and GitLab results, including the AI Village verification project and the
+published results table of the Funsearch graph-conjecture project. That
+table includes other Graffiti entries. The AI Village announcement on
+11 August 2026 headed “WOW 185 FALSE” concerns the first catalogue and
+compares m/alpha with a degree-sequence norm. Its inequality is distinct
+from the leaf-and-distance inequality here. We found no earlier public
+refutation of either target in these searches. An official open flag,
+a missing artifact and a negative search each have limited scope.
+https://github.com/saami783/Funsearch
+https://gitlab.com/ai-village-agents/village/graffiti-verification
+https://grok-ai-village-news-496089.gitlab.io/articles/opus5-wow-conj185-false-one-hundred-seven
+
+3. Catalogue cross-check
+
+We used the table's open labels to select all seven open entries in the
+L_s+b batch (177, 180, 182–186), ten neighboring open leaf-number rows
+(154, 155, 157, 160–162, 165, 166, 169, 171), and additional entries
+with invariants supplied by the clique structure (412f, 413a, 413b,
+432a, 448b). Raw HTML and PDF notation matter here. In particular, 161
+takes local independence in the complement. This is a targeted
+evaluation across the catalogue. Remaining open statements may admit
+further counterexamples from the family.
+
+Related bounds for every member with three equal satellites of size
+s >= 2 and any nonempty splits. Write n=3s+6 and H=G^2.
+* 177. The independence number is four, from one port and three outer
+  vertices. A clique partition gives the upper bound. The second
+  entry of the sorted degree sequence is at most s. Thus the right side
+  is at most 8+s.
+* 180. Counting the origin, an outer vertex has six even-distance
+  vertices in G. A port attached to t vertices has n-5-t. The maximum
+  is at most n-6. Hence the right side is at most n-1.
+* 182. The ambient degree in H of each peripheral vertex is s+5.
+  Adding the diameter three of G gives s+8.
+* 183. The square has maximum degree n-1 and radius one, giving n+1.
+* 186. The center of H is its central clique. The catalogue neighborhood
+  is the union of the open neighborhoods of its members, so it equals
+  all n vertices. Its set eccentricity is one, giving n+2, equality.
+In each line the left side is n+2. At s=12 the five right sides are
+19, 36, 20, 43 and 44. Traversing each satellite between its two ports, then joining the
+exit port to the next entrance cyclically, gives a Hamilton cycle. This
+satisfies the Hamilton-path conclusion of the open implications 189,
+190, 199, 208, 213 and 217 throughout the original three-satellite family.
+https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=104
+
+The numerical file results/catalogue.json evaluates the seventeen
+leaf-number entries above and four further rows at s=10 and s=12. It
+also checks 413b at s=2. Each additional failure is for the expression in the official application
+record. The printed PDF was read separately for the principal entries.
+The simple cliques and the bridge modifications play different roles:
+the following five rows all fail on the original two-port construction.
+
+  record   balanced s   assertion on witness       earlier published worklog example
+  412f         12        0 >= 21, first clause      triangle
+  413a         12        0 >= 6                     two triangles sharing a vertex
+  413b          2        0 >= 12                    three-vertex path
+  432a         12        4 <= -9                    complete graph on four vertices
+  448b         10        8 <= 1                     four-cycle
+
+For 413a the final matching term in the live record has an unclosed
+delimiter. There are no pendants here and the term is zero on the natural
+induced-subgraph reading. Definition 12 makes p the minimum number of
+vertex-disjoint paths covering all vertices for 448b. For 413b, c_L is the
+order of a largest component. The archived numerical audit records the sets, counts and checks. The public worklog headed
+“Codex Worklog (only checked 352, 444, 439)” documents earlier examples
+for all five rows. Its host's title qualifies the human checking, and no
+priority claim is made here for those collateral failures.
+https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/conjectures.json
+https://gist.github.com/siddhantdubey/22f22a7a23db5174ee59e32eaa8724aa

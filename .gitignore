@@ -1,0 +1,9 @@
+.lake/
+__pycache__/
+*.aux
+*.fls
+*.fdb_latexmk
+*.log
+*.out
+.DS_Store
+results/census-*.json

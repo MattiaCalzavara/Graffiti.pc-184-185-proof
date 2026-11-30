@@ -1,0 +1,342 @@
+{
+  "original42": {
+    "n": 42,
+    "edges": 249,
+    "delta": 41,
+    "radius": 1,
+    "diameter": 2,
+    "periphery": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+    ],
+    "all_ordered_sum": 2586,
+    "W2": 1293,
+    "peripheral_ordered_sum": 2340,
+    "row_histograms": [
+      {
+        "d1": 17,
+        "d2": 24,
+        "d3": 0,
+        "transmission": 65,
+        "rows": 36
+      },
+      {
+        "d1": 41,
+        "d2": 0,
+        "d3": 0,
+        "transmission": 41,
+        "rows": 6
+      }
+    ],
+    "L_s": 36,
+    "b": 8,
+    "sizes": [
+      12,
+      12,
+      12
+    ],
+    "184": {
+      "denominator": 1476,
+      "sum": 2340,
+      "average": "65/41",
+      "scaled_left": 4428,
+      "scaled_right": 4680,
+      "margin": "-7/41"
+    },
+    "185": {
+      "denominator": 1722,
+      "sum": 2586,
+      "average": "431/287",
+      "scaled_left": 5166,
+      "scaled_right": 5172,
+      "margin": "-1/287"
+    }
+  },
+  "original22": {
+    "n": 22,
+    "edges": 66,
+    "delta": 21,
+    "radius": 1,
+    "diameter": 2,
+    "periphery": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "all_ordered_sum": 632,
+    "W2": 316,
+    "peripheral_ordered_sum": 506,
+    "row_histograms": [
+      {
+        "d1": 10,
+        "d2": 11,
+        "d3": 0,
+        "transmission": 32,
+        "rows": 10
+      },
+      {
+        "d1": 11,
+        "d2": 10,
+        "d3": 0,
+        "transmission": 31,
+        "rows": 6
+      },
+      {
+        "d1": 21,
+        "d2": 0,
+        "d3": 0,
+        "transmission": 21,
+        "rows": 6
+      }
+    ],
+    "L_s": 16,
+    "b": 8,
+    "sizes": [
+      5,
+      5,
+      6
+    ],
+    "184": {
+      "denominator": 336,
+      "sum": 506,
+      "average": "253/168",
+      "scaled_left": 1008,
+      "scaled_right": 1012,
+      "margin": "-1/84"
+    },
+    "185": {
+      "denominator": 462,
+      "sum": 632,
+      "average": "316/231",
+      "scaled_left": 1386,
+      "scaled_right": 1264,
+      "margin": "61/231"
+    }
+  },
+  "bridge17": {
+    "n": 17,
+    "edges": 38,
+    "delta": 16,
+    "radius": 1,
+    "diameter": 2,
+    "periphery": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "all_ordered_sum": 402,
+    "W2": 201,
+    "peripheral_ordered_sum": 386,
+    "row_histograms": [
+      {
+        "d1": 6,
+        "d2": 10,
+        "d3": 0,
+        "transmission": 26,
+        "rows": 5
+      },
+      {
+        "d1": 7,
+        "d2": 9,
+        "d3": 0,
+        "transmission": 25,
+        "rows": 6
+      },
+      {
+        "d1": 10,
+        "d2": 6,
+        "d3": 0,
+        "transmission": 22,
+        "rows": 1
+      },
+      {
+        "d1": 11,
+        "d2": 5,
+        "d3": 0,
+        "transmission": 21,
+        "rows": 4
+      },
+      {
+        "d1": 16,
+        "d2": 0,
+        "d3": 0,
+        "transmission": 16,
+        "rows": 1
+      }
+    ],
+    "L_s": 11,
+    "b": 8,
+    "sizes": [
+      6,
+      3,
+      3
+    ],
+    "184": {
+      "denominator": 256,
+      "sum": 386,
+      "average": "193/128",
+      "scaled_left": 768,
+      "scaled_right": 772,
+      "margin": "-1/64"
+    },
+    "185": {
+      "denominator": 272,
+      "sum": 402,
+      "average": "201/136",
+      "scaled_left": 816,
+      "scaled_right": 804,
+      "margin": "3/68"
+    }
+  },
+  "bridge20": {
+    "n": 20,
+    "edges": 52,
+    "delta": 19,
+    "radius": 1,
+    "diameter": 2,
+    "periphery": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "all_ordered_sum": 572,
+    "W2": 286,
+    "peripheral_ordered_sum": 553,
+    "row_histograms": [
+      {
+        "d1": 7,
+        "d2": 12,
+        "d3": 0,
+        "transmission": 31,
+        "rows": 6
+      },
+      {
+        "d1": 8,
+        "d2": 11,
+        "d3": 0,
+        "transmission": 30,
+        "rows": 8
+      },
+      {
+        "d1": 11,
+        "d2": 8,
+        "d3": 0,
+        "transmission": 27,
+        "rows": 1
+      },
+      {
+        "d1": 13,
+        "d2": 6,
+        "d3": 0,
+        "transmission": 25,
+        "rows": 4
+      },
+      {
+        "d1": 19,
+        "d2": 0,
+        "d3": 0,
+        "transmission": 19,
+        "rows": 1
+      }
+    ],
+    "L_s": 14,
+    "b": 8,
+    "sizes": [
+      7,
+      4,
+      4
+    ],
+    "184": {
+      "denominator": 361,
+      "sum": 553,
+      "average": "553/361",
+      "scaled_left": 1083,
+      "scaled_right": 1106,
+      "margin": "-23/361"
+    },
+    "185": {
+      "denominator": 380,
+      "sum": 572,
+      "average": "143/95",
+      "scaled_left": 1140,
+      "scaled_right": 1144,
+      "margin": "-1/95"
+    }
+  }
+}

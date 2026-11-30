@@ -1,0 +1,608 @@
+{
+  "2": {
+    "size": 2,
+    "n": 12,
+    "rows": {
+      "413b": {
+        "lhs": "0",
+        "relation": ">=",
+        "rhs": "12",
+        "holds": false
+      }
+    },
+    "degree_two_vertices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "largest_component": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "minimum_vertex_cut": [
+      0,
+      1
+    ]
+  },
+  "10": {
+    "size": 10,
+    "n": 36,
+    "rows": {
+      "154": {
+        "lhs": "30",
+        "relation": ">=",
+        "rhs": "26/25",
+        "holds": true
+      },
+      "155": {
+        "lhs": "30",
+        "relation": ">=",
+        "rhs": "2",
+        "holds": true
+      },
+      "157": {
+        "lhs": "30",
+        "relation": ">=",
+        "rhs": "sqrt(200)",
+        "holds": true
+      },
+      "160": {
+        "lhs": "30",
+        "relation": ">=",
+        "rhs": "2",
+        "holds": true
+      },
+      "161": {
+        "lhs": "30",
+        "relation": ">=",
+        "rhs": "10",
+        "holds": true
+      },
+      "162": {
+        "lhs": "30",
+        "relation": ">=",
+        "rhs": "0",
+        "holds": true
+      },
+      "165": {
+        "lhs": "30",
+        "relation": ">=",
+        "rhs": "0",
+        "holds": true
+      },
+      "166": {
+        "lhs": "30",
+        "relation": ">=",
+        "rhs": "0/sqrt(2)",
+        "holds": true
+      },
+      "169": {
+        "lhs": "30",
+        "relation": ">=",
+        "rhs": "21",
+        "holds": true
+      },
+      "171": {
+        "lhs": "30",
+        "relation": ">=",
+        "rhs": "725/69",
+        "holds": true
+      },
+      "177": {
+        "lhs": "38",
+        "relation": ">=",
+        "rhs": "18",
+        "holds": true
+      },
+      "180": {
+        "lhs": "38",
+        "relation": ">=",
+        "rhs": "31",
+        "holds": true
+      },
+      "182": {
+        "lhs": "38",
+        "relation": ">=",
+        "rhs": "18",
+        "holds": true
+      },
+      "183": {
+        "lhs": "38",
+        "relation": ">=",
+        "rhs": "37",
+        "holds": true
+      },
+      "184": {
+        "lhs": "38",
+        "relation": ">=",
+        "rhs": "267/7",
+        "holds": false
+      },
+      "185": {
+        "lhs": "38",
+        "relation": ">=",
+        "rhs": "797/21",
+        "holds": true
+      },
+      "186": {
+        "lhs": "38",
+        "relation": ">=",
+        "rhs": "38",
+        "holds": true
+      },
+      "412f": {
+        "lhs": "0",
+        "relation": ">=",
+        "rhs": "18",
+        "holds": false
+      },
+      "413a": {
+        "lhs": "0",
+        "relation": ">=",
+        "rhs": "0",
+        "holds": true
+      },
+      "432a": {
+        "lhs": "4",
+        "relation": "<=",
+        "rhs": "-6",
+        "holds": false
+      },
+      "448b": {
+        "lhs": "8",
+        "relation": "<=",
+        "rhs": "1",
+        "holds": false
+      }
+    },
+    "critical_maximum": [
+      0,
+      0
+    ],
+    "perfect_matching": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        16,
+        17
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        26,
+        27
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        30,
+        31
+      ],
+      [
+        32,
+        33
+      ],
+      [
+        34,
+        35
+      ]
+    ],
+    "hamilton_cycle": [
+      0,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      1,
+      2,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      3,
+      4,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      5
+    ],
+    "minimum_vertex_cut": [
+      0,
+      1
+    ],
+    "two_independent_set": [
+      0,
+      2,
+      14,
+      15,
+      24,
+      25,
+      26,
+      27
+    ],
+    "annihilation": 18,
+    "independent_domination": 4,
+    "alpha": 4,
+    "even_distance_counts": [
+      6,
+      26
+    ],
+    "radial_circle_sizes": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "boundary_average_in_original": "69/29"
+  },
+  "12": {
+    "size": 12,
+    "n": 42,
+    "rows": {
+      "154": {
+        "lhs": "36",
+        "relation": ">=",
+        "rhs": "31/30",
+        "holds": true
+      },
+      "155": {
+        "lhs": "36",
+        "relation": ">=",
+        "rhs": "2",
+        "holds": true
+      },
+      "157": {
+        "lhs": "36",
+        "relation": ">=",
+        "rhs": "sqrt(294)",
+        "holds": true
+      },
+      "160": {
+        "lhs": "36",
+        "relation": ">=",
+        "rhs": "2",
+        "holds": true
+      },
+      "161": {
+        "lhs": "36",
+        "relation": ">=",
+        "rhs": "12",
+        "holds": true
+      },
+      "162": {
+        "lhs": "36",
+        "relation": ">=",
+        "rhs": "0",
+        "holds": true
+      },
+      "165": {
+        "lhs": "36",
+        "relation": ">=",
+        "rhs": "4",
+        "holds": true
+      },
+      "166": {
+        "lhs": "36",
+        "relation": ">=",
+        "rhs": "6/sqrt(2)",
+        "holds": true
+      },
+      "169": {
+        "lhs": "36",
+        "relation": ">=",
+        "rhs": "26",
+        "holds": true
+      },
+      "171": {
+        "lhs": "36",
+        "relation": ">=",
+        "rhs": "1050/83",
+        "holds": true
+      },
+      "177": {
+        "lhs": "44",
+        "relation": ">=",
+        "rhs": "19",
+        "holds": true
+      },
+      "180": {
+        "lhs": "44",
+        "relation": ">=",
+        "rhs": "36",
+        "holds": true
+      },
+      "182": {
+        "lhs": "44",
+        "relation": ">=",
+        "rhs": "20",
+        "holds": true
+      },
+      "183": {
+        "lhs": "44",
+        "relation": ">=",
+        "rhs": "43",
+        "holds": true
+      },
+      "184": {
+        "lhs": "44",
+        "relation": ">=",
+        "rhs": "1811/41",
+        "holds": false
+      },
+      "185": {
+        "lhs": "44",
+        "relation": ">=",
+        "rhs": "12629/287",
+        "holds": false
+      },
+      "186": {
+        "lhs": "44",
+        "relation": ">=",
+        "rhs": "44",
+        "holds": true
+      },
+      "412f": {
+        "lhs": "0",
+        "relation": ">=",
+        "rhs": "21",
+        "holds": false
+      },
+      "413a": {
+        "lhs": "0",
+        "relation": ">=",
+        "rhs": "6",
+        "holds": false
+      },
+      "432a": {
+        "lhs": "4",
+        "relation": "<=",
+        "rhs": "-9",
+        "holds": false
+      },
+      "448b": {
+        "lhs": "8",
+        "relation": "<=",
+        "rhs": "37",
+        "holds": true
+      }
+    },
+    "critical_maximum": [
+      0,
+      0
+    ],
+    "perfect_matching": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        16,
+        17
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        26,
+        27
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        30,
+        31
+      ],
+      [
+        32,
+        33
+      ],
+      [
+        34,
+        35
+      ],
+      [
+        36,
+        37
+      ],
+      [
+        38,
+        39
+      ],
+      [
+        40,
+        41
+      ]
+    ],
+    "hamilton_cycle": [
+      0,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      1,
+      2,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      3,
+      4,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      5
+    ],
+    "minimum_vertex_cut": [
+      0,
+      1
+    ],
+    "two_independent_set": [
+      0,
+      2,
+      16,
+      17,
+      28,
+      29,
+      30,
+      31
+    ],
+    "annihilation": 21,
+    "independent_domination": 4,
+    "alpha": 4,
+    "even_distance_counts": [
+      6,
+      31
+    ],
+    "radial_circle_sizes": [
+      30,
+      30,
+      30,
+      30,
+      30,
+      30
+    ],
+    "boundary_average_in_original": "83/35"
+  }
+}

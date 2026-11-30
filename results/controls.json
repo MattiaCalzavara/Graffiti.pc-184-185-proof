@@ -1,0 +1,174 @@
+{
+  "reference_graphs": {
+    "C5[K4]": {
+      "n": 20,
+      "L_s": 17,
+      "b": 4,
+      "square_delta": 19,
+      "margin184": "0",
+      "margin185": "0"
+    },
+    "D5": {
+      "n": 10,
+      "L_s": 4,
+      "b": 8,
+      "square_delta": 5,
+      "margin184": "7/3",
+      "margin185": "139/45"
+    },
+    "D6": {
+      "n": 11,
+      "L_s": 4,
+      "b": 9,
+      "square_delta": 5,
+      "margin184": "16/5",
+      "margin185": "208/55"
+    },
+    "D7": {
+      "n": 12,
+      "L_s": 4,
+      "b": 10,
+      "square_delta": 5,
+      "margin184": "37/11",
+      "margin185": "145/33"
+    },
+    "D8": {
+      "n": 13,
+      "L_s": 4,
+      "b": 11,
+      "square_delta": 5,
+      "margin184": "38/9",
+      "margin185": "66/13"
+    },
+    "D9": {
+      "n": 14,
+      "L_s": 4,
+      "b": 12,
+      "square_delta": 5,
+      "margin184": "57/13",
+      "margin185": "519/91"
+    },
+    "D10": {
+      "n": 15,
+      "L_s": 4,
+      "b": 13,
+      "square_delta": 5,
+      "margin184": "110/21",
+      "margin185": "134/21"
+    },
+    "D11": {
+      "n": 16,
+      "L_s": 4,
+      "b": 14,
+      "square_delta": 5,
+      "margin184": "27/5",
+      "margin185": "421/60"
+    },
+    "D12": {
+      "n": 17,
+      "L_s": 4,
+      "b": 15,
+      "square_delta": 5,
+      "margin184": "25/4",
+      "margin185": "523/68"
+    }
+  },
+  "earlier_search_families": {
+    "barbells": {
+      "count": 168,
+      "failures": {
+        "184": 0,
+        "185": 0
+      },
+      "minimum": {
+        "184": {
+          "margin": "1/64",
+          "parameters": [
+            8,
+            8,
+            2
+          ]
+        },
+        "185": {
+          "margin": "5/68",
+          "parameters": [
+            8,
+            8,
+            2
+          ]
+        }
+      }
+    },
+    "matchings": {
+      "count": 112,
+      "failures": {
+        "184": 0,
+        "185": 0
+      },
+      "minimum": {
+        "184": {
+          "margin": "1/15",
+          "parameters": [
+            8,
+            8,
+            1
+          ]
+        },
+        "185": {
+          "margin": "11/60",
+          "parameters": [
+            8,
+            8,
+            1
+          ]
+        }
+      }
+    },
+    "two_satellites": {
+      "count": 11,
+      "failures": {
+        "184": 0,
+        "185": 0
+      },
+      "minimum": {
+        "184": {
+          "margin": "1/9",
+          "parameters": [
+            2,
+            12
+          ]
+        },
+        "185": {
+          "margin": "5/21",
+          "parameters": [
+            2,
+            12
+          ]
+        }
+      }
+    },
+    "three_satellites": {
+      "count": 11,
+      "failures": {
+        "184": 7,
+        "185": 1
+      },
+      "minimum": {
+        "184": {
+          "margin": "-7/41",
+          "parameters": [
+            3,
+            12
+          ]
+        },
+        "185": {
+          "margin": "-1/287",
+          "parameters": [
+            3,
+            12
+          ]
+        }
+      }
+    }
+  }
+}

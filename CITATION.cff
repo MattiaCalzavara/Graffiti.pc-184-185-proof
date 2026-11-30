@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying research note."
+title: "A common family of counterexamples to Graffiti.pc Conjectures 184 and 185"
+authors:
+  - family-names: Calzavara
+    given-names: Mattia
+    affiliation: University of Padova
+type: software
+license: MIT
+preferred-citation:
+  type: unpublished
+  doi: "10.5281/zenodo.24659187"
+  title: "A common family of counterexamples to Graffiti.pc Conjectures 184 and 185"
+  authors:
+    - family-names: Calzavara
+      given-names: Mattia
+      affiliation: University of Padova
+  year: 2026
+  month: 11
+  notes: "Research preprint, 29 November 2026. Technical audit completed. Journal peer review pending."

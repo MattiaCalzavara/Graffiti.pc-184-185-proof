@@ -1,0 +1,24 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+✔ [2/16] Built Common184185.Finite (2.7s)
+✔ [4/16] Built Common184185.Graph (246ms)
+✔ [6/16] Built Common184185.Trees (292ms)
+✔ [8/16] Built Common184185.Metric (270ms)
+✔ [10/16] Built Common184185.Trunk (258ms)
+✔ [12/16] Built Common184185.Witness (1.2s)
+✔ [14/16] Built Common184185 (1.4s)
+Build completed successfully (16 jobs).
+'Common184185.refute184' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Common184185.refute185' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean adjacency agrees with the supplied edge list (249 edges).
+replaying Common184185 with --fresh
+theorem Common184185.refute184 : Not Common184185.Conjecture184 := _
+
+theorem Common184185.refute185 : Not Common184185.Conjecture185 := _
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+Checked 4001 declarations with no errors

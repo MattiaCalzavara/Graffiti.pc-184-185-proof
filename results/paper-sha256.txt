@@ -1,0 +1,2 @@
+bb49c0a9d62642d968bdcb733017daed765602e17a7627c6b591bdb0b75f04f3  paper/note.tex
+a491ee722e3ee23681f77014fdf0bc73d6fb84f38863e13cffd5e1d02f9e6dd8  paper/Calzavara_Graffiti_pc_184-185_Counterexamples.pdf

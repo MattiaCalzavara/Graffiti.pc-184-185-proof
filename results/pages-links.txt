@@ -23,3 +23,6 @@ Zenodo publication is pending. The resolver did not return a public record in th
 The README badge is a local SVG, independent of a badge server. Its link and the visible Pages link use the same resolver URL as preferred-citation.doi.
 The three scholarly resources were retrieved. The three GitHub project URLs remained unconfirmed through the web interface.
 The updated HTML and all seven linked local resources passed HTTP body checks and all internal anchors resolved. TCP binding was denied; the transport was a local socket pair. Chromium aborted at startup for both requested viewport sizes, so visual rendering was not verified.
+
+Repository URL confirmed by the author: https://github.com/MattiaCalzavara/Graffiti.pc-184-185-proof
+Expected project Pages URL: https://mattiacalzavara.github.io/Graffiti.pc-184-185-proof/

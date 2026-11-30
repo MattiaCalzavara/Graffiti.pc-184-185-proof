@@ -71,7 +71,7 @@ To preview GitHub Pages from the repository root, run the following and open htt
 
     python3 -m http.server 8000 --bind 127.0.0.1 --directory docs
 
-Run python3 -B computational/check_site.py to check response bodies and internal anchors. It starts its own HTTP server. Where the operating environment prohibits a TCP listener, it serves the same HTTP exchanges over local stream socket pairs. Pass --require-tcp to require a browser-accessible loopback listener. The intended repository is https://github.com/MattiaCalzavara/graffiti-pc-184-185-proof and the intended site is https://mattiacalzavara.github.io/graffiti-pc-184-185-proof/. Both are prospective addresses.
+Run python3 -B computational/check_site.py to check response bodies and internal anchors. It starts its own HTTP server. Where the operating environment prohibits a TCP listener, it serves the same HTTP exchanges over local stream socket pairs. Pass --require-tcp to require a browser-accessible loopback listener. [Public repository](https://github.com/MattiaCalzavara/Graffiti.pc-184-185-proof) · [GitHub Pages project URL](https://mattiacalzavara.github.io/Graffiti.pc-184-185-proof/).
 
 ## References and disclosure
 

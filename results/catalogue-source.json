@@ -1,4 +1,27 @@
 {
+  "attribution_update": {
+    "as_of": "2026-12-01",
+    "catalogue_updated": "2026-11-30",
+    "provenance": "Author-reported entries in the updated UHD register. The audit_date, digests and principal_records below describe the 27 November snapshot.",
+    "entries": [
+      {
+        "id": 184,
+        "status": "open",
+        "substatus": "pendingreview",
+        "submitter": "Mattia Calzavara",
+        "submitted": "2026-11-30"
+      },
+      {
+        "id": 185,
+        "status": "closed",
+        "substatus": "counterexample",
+        "submitter": "Yuval Dobzinski",
+        "submitted": "2026-11-25",
+        "construction": "Central K6 and three satellite cliques, including the 42-vertex example.",
+        "assistance": "OpenAI Codex"
+      }
+    ]
+  },
   "official_catalogue": "https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/",
   "audit_date": "2026-11-27",
   "catalogue_pdf": "https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=107",

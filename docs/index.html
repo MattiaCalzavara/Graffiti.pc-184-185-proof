@@ -9,13 +9,14 @@
 <body><a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap top"><a href="#main">Mattia Calzavara</a><nav aria-label="Sections"><a href="#construction">Construction</a><a href="#proof">Verification</a><a href="#references">References</a></nav></div></header>
 <main class="wrap" id="main">
-<p class="meta">Research note &nbsp; / &nbsp; 29 November 2026</p>
+<p class="meta">Research note &nbsp; / &nbsp; 1 December 2026</p>
 <h1>A common family of counterexamples to Graffiti.pc Conjectures 184 and 185</h1>
 <p class="by">Mattia Calzavara · University of Padova</p>
-<p class="intro">Three outer cliques and six central vertices give an infinite family refuting two lower bounds on spanning-tree leaves and induced bipartite subgraphs.</p>
+<p class="intro">Yuval Dobzinski’s counterexample to Conjecture 185 also refutes Conjecture 184. This note gives the exact thresholds, smaller witnesses and Lean proofs for both inequalities.</p>
 <div class="actions"><a class="button" href="Calzavara_Graffiti_pc_184-185_Counterexamples.pdf">Read the paper <span aria-hidden="true">↗</span></a><a href="note.tex">LaTeX source</a><a href="arxiv-source.tar.gz">Source archive</a></div>
 <p class="meta">Preprint · Technical audit completed · Journal peer review pending · <a href="https://doi.org/10.5281/zenodo.24659187">Reserved Zenodo DOI 10.5281/zenodo.24659187</a></p>
 <!-- Zenodo publication pending. -->
+<section><h2>Catalogue attribution</h2><p>On 25 November 2026 Yuval Dobzinski submitted the family with a central K<sub>6</sub> and three satellite cliques, including the 42-vertex example, using OpenAI Codex. The catalogue credits him with the counterexample and lists 185 as <strong>closed</strong>. Calzavara independently rediscovered this construction and submitted its application to 184 on 30 November 2026. Entry 184 is <strong>open, pending review</strong>. <a href="https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/">Official catalogue, updated 30 November 2026</a>.</p></section>
 <section><h2>The conjectures</h2><p>For a finite simple connected graph <i>G</i> of order at least two, let <i>H</i> be its square. Write <i>L</i><sub>s</sub> for the maximum number of leaves in a spanning tree of <i>G</i> and <i>b</i> for the maximum order of an induced bipartite subgraph of <i>G</i>.</p>
 <div class="equation"><strong>184</strong><span><i>L</i><sub>s</sub> + <i>b</i> ≥ Δ(<i>H</i>) + 2<span class="mean">d</span><sub>H</sub>(<i>B</i>)</span></div>
 <div class="equation"><strong>185</strong><span><i>L</i><sub>s</sub> + <i>b</i> ≥ Δ(<i>H</i>) + 2<span class="mean">d</span><sub>H</sub>(<i>V</i>)</span></div>
@@ -33,5 +34,5 @@
 <p>From the repository root, run <code>./verify.sh</code> with the pinned Lean release and Python 3. The README documents the optional bounded searches.</p>
 <div class="actions"><a href="verification.txt">Kernel and Nanoda transcript</a><a href="certificates.json">Exact certificates</a><a href="https://github.com/MattiaCalzavara/Graffiti.pc-184-185-proof">GitHub repository</a></div></section>
 <section id="references"><h2>References and related work</h2><ul><li>Ermelinda DeLaViña, <a href="https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/">Written on the Wall II, entries 184–185</a>.</li><li>DeLaViña and Waller, <a href="https://www.combinatorics.org/ojs/index.php/eljc/article/view/v15i1r33">Spanning trees with many leaves and average distance</a> (2008).</li><li>Kuber Mehta, <a href="https://github.com/Kuberwastaken/c5-k4/blob/main/results/expansion/wowii_173_wall.md">the diameter-two case</a> (2026).</li><li>Previous projects by the author: <a href="https://github.com/MattiaCalzavara/Graffiti.pc-183-proof">Graffiti.pc 183</a> and <a href="https://github.com/MattiaCalzavara/gaetz-gao-conjecture-proof">the Gaetz–Gao conjecture</a>.</li></ul></section>
-<section><h2>AI disclosure</h2><p>The author supplied the peripheral average for 184. OpenAI Codex assisted with the mathematical investigation, counterexample discovery, proofs, Lean formalization, computational experiments, literature search and preparation of the paper and figures. Journal peer review is pending.</p></section>
+<section><h2>AI disclosure</h2><p>The author supplied the peripheral average for 184. OpenAI Codex assisted with the mathematical investigation, independent rediscovery of the two-port family, development of the bridge variant, proofs, Lean formalization, computational experiments, literature search and preparation of the paper and figures. Journal peer review is pending.</p></section>
 </main></body></html>

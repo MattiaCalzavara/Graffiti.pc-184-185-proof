@@ -1,12 +1,29 @@
 Graffiti.pc 184 and 185 in Written on the Wall II
 Source, originality and catalogue audit · 27 November 2026
 
+ATTRIBUTION UPDATE · 1 December 2026
+
+The UHD catalogue homepage dates its update to 30 November 2026. The author
+reports the following entries from the updated register.
+
+184 — open, pendingreview. Submission by Mattia Calzavara, 30 November 2026.
+185 — closed, counterexample. Submission by Yuval Dobzinski, 25 November
+2026, using OpenAI Codex. The same central K6 and three satellite cliques
+include the 42-vertex witness. Calzavara independently recovered the family.
+The separate contributions in the note include the application to 184, smaller
+witnesses and the Lean verification of both failures on the 42-vertex graph.
+https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/
+
+HISTORICAL AUDIT · 27 November 2026
+
+The status flags, file digests and searches below describe the earlier
+snapshot. Its search did not identify Dobzinski's submission.
+
 RESULT AND SCOPE
 
 The two universal inequalities have explicit mathematical counterexamples.
 The accompanying preprint gives the proofs. The two Lean theorems each refute
-one catalogue inequality on the same 42-vertex graph. Priority remains
-undetermined. Searches cover public indexed material and the snapshots
+one catalogue inequality on the same 42-vertex graph. Searches cover public indexed material and the snapshots
 specified below. They cannot establish the absence of earlier work.
 
 1. Catalogue and interpretation

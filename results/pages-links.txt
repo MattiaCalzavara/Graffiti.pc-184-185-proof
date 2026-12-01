@@ -26,3 +26,11 @@ The updated HTML and all seven linked local resources passed HTTP body checks an
 
 Repository URL confirmed by the author: https://github.com/MattiaCalzavara/Graffiti.pc-184-185-proof
 Expected project Pages URL: https://mattiacalzavara.github.io/Graffiti.pc-184-185-proof/
+
+1 December 2026 · Attribution revision
+The official landing page showed “Last updated: November 30, 2026”.
+The updated entry comments could not be retrieved independently via the web
+interface. The submission details in this revision follow the author's reading
+of the register. The hosted Pages URL and DOI could not be retrieved here.
+The revised clean-copy HTTP resource and anchor checks passed. The strict TCP
+bind returned EPERM. The local HTTP responses are recorded in verification.txt.

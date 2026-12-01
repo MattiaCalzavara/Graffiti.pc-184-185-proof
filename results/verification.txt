@@ -1,11 +1,13 @@
+1 December 2026 · Attribution revision · Clean source copy
+
 Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
-✔ [2/16] Built Common184185.Finite (2.7s)
-✔ [4/16] Built Common184185.Graph (247ms)
-✔ [6/16] Built Common184185.Metric (276ms)
-✔ [8/16] Built Common184185.Trees (297ms)
-✔ [10/16] Built Common184185.Trunk (260ms)
-✔ [12/16] Built Common184185.Witness (1.2s)
-✔ [14/16] Built Common184185 (1.4s)
+✔ [2/16] Built Common184185.Finite (2.9s)
+✔ [4/16] Built Common184185.Graph (300ms)
+✔ [6/16] Built Common184185.Trees (388ms)
+✔ [8/16] Built Common184185.Metric (367ms)
+✔ [10/16] Built Common184185.Trunk (325ms)
+✔ [12/16] Built Common184185.Witness (1.3s)
+✔ [14/16] Built Common184185 (1.5s)
 Build completed successfully (16 jobs).
 'Common184185.refute184' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Common184185.refute185' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -27,26 +29,21 @@ original22 order 22 margins -1/84 61/231
 bridge17 order 17 margins -1/64 3/68
 bridge20 order 20 margins -23/361 -1/95
 Transport: local stream socket pair (TCP bind restricted)
-HTTP 200 index.html 5778 bytes
-HTTP 200 arxiv-source.tar.gz 6725 bytes
+HTTP 200 index.html 6570 bytes
+HTTP 200 Calzavara_Graffiti_pc_184-185_Counterexamples.pdf 423418 bytes
+HTTP 200 arxiv-source.tar.gz 6893 bytes
 HTTP 200 certificates.json 5199 bytes
 HTTP 200 construction.svg 2512 bytes
-HTTP 200 note.pdf 422617 bytes (historical filename)
-HTTP 200 note.tex 15727 bytes
+HTTP 200 note.tex 16239 bytes
 HTTP 200 style.css 1879 bytes
 HTTP 200 verification.txt 1131 bytes
 All local resources and internal anchors passed.
 
-29 November 2026 · Revised release
-Fresh exported source tree. ./verify.sh exited 0.
-Independent edge-only verifier passed. Regenerated four-certificate JSON matched the archived file.
-Order 22: ten outer rows of transmission 32, six outer rows of transmission 31, six central rows of transmission 21.
-The paper, README and HTML witness tables agree row by row with the exact certificates.
-The only arXiv source archive member is note.tex, identical to the distributed source.
-Recompilation from the extracted archive produced a byte-identical four-page PDF. All pages inspected visually.
-No unresolved references, warnings or overfull boxes in the final TeX log.
-The official catalogue URI was verified inside the compiled PDF.
-PDF SHA-256: a491ee722e3ee23681f77014fdf0bc73d6fb84f38863e13cffd5e1d02f9e6dd8
-For the local HTTP transport and outbound link checks see pages-links.txt.
-
-Release filename check: the README build command reproduced Calzavara_Graffiti_pc_184-185_Counterexamples.pdf byte for byte. The updated Pages PDF link returned HTTP 200 (422617 bytes).
+The separate edge-list verifier also exited successfully. Compared the four
+margin pairs against the manuscript tables, README, Pages and certificate JSON.
+The manuscript's mathematical Sections 2 and 3 matched the previous revision
+byte for byte. The catalogue attribution was checked across the revised files.
+The standalone TeX source archive reproduced the four-page PDF byte for byte.
+All four pages were inspected. The final TeX log contained no warnings,
+unresolved references, or overfull or underfull boxes.
+PDF SHA-256: 48e2b69fc51a2908cb1d70a3b6b6403be54c3b87a9f74f42aeae91d4bfcc511b

@@ -28,11 +28,11 @@
 \setlength{\parindent}{1em}
 \title{\vspace{-1.4em}A common family of counterexamples to\\ Graffiti.pc Conjectures 184 and 185}
 \author{Mattia Calzavara\\[2pt]\small University of Padova}
-\date{29 November 2026}
+\date{1 December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-Two conjectures of Graffiti.pc bound a sum of spanning-tree and induced-subgraph invariants using distances in the square of a graph. We construct a clique with three outer cliques of order $s$. The first inequality fails exactly for $s\ge6$ and the second exactly for $s\ge12$. At $s=12$ the respective margins are $-7/41$ and $-1/287$. A modification with one bridge gives a common counterexample on 20 vertices and a counterexample to the first inequality on 17 vertices. Lean and Nanoda verify the two refutations using the 42-vertex graph.
+On 25 November 2026 Yuval Dobzinski submitted a counterexample to Graffiti.pc Conjecture 185 built from a central $K_6$ and three outer cliques. We independently recovered this family and show that it also refutes Conjecture 184. For outer cliques of common order $s$, the two inequalities fail exactly for $s\ge6$ and $s\ge12$, respectively. Dobzinski's 42-vertex example has margins $-7/41$ and $-1/287$. A one-bridge modification refutes 184 on 17 vertices and both conjectures on 20 vertices. Lean verifies both refutations on the 42-vertex graph, with an independent check by Nanoda.
 \end{abstract}
 \section{The two inequalities}
 Let $G$ be a finite simple connected graph of order $n\ge2$. Its square $H=G^2$ joins distinct vertices at distance at most two in $G$. Write $\Ls(G)$ for the maximum number of leaves in a spanning tree, $b(G)$ for the maximum order of an induced bipartite subgraph, and $B(H)$ for the vertices of maximum eccentricity in $H$. For $\varnothing\ne U\subseteq V(H)$ put
@@ -44,6 +44,8 @@ The two entries in DeLaVi\~na's \emph{Written on the Wall II}, announced on 8 Au
  \Ls(G)+b(G)&\ge\Delta(H)+2\av_H(B(H)), \tag{184}\\
  \Ls(G)+b(G)&\ge\Delta(H)+2\av_H(V(H)). \tag{185}
 \end{align}
+In the catalogue update of 30 November 2026, entry 185 is closed with a counterexample credited to Yuval Dobzinski. His submission of 25 November, made with OpenAI Codex, gives the same three-satellite family and its 42-vertex member. Entry 184 is open pending review of the author's submission of 30 November~\cite{catalog}.
+
 The catalogue specifies positive distances for (184). Two distinct peripheral vertices therefore contribute both orientations. In (185), averaging over unordered pairs gives the same value. We write $M_j$ for the left side minus the right side of bound $j$.
 
 \begin{center}
@@ -180,14 +182,15 @@ For the 42-vertex witness, Lean constructs the graph, proves the two extremal in
 
 \paragraph{Reproduction.} Run \texttt{./verify.sh} in the accompanying repository for the Lean build, fresh kernel replay, Nanoda check and exact graph certificates. Lean 4.36.0 uses only its standard library. Both theorems depend on \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. Nanoda accepted all 4\,001 exported declarations. The README gives commands for the bounded searches.
 
-\paragraph{Prior work.} DeLaVi\~na and Waller proved $\Ls+b\ge n+1$~\cite[Theorem~4]{dw}. Mehta observed that for diameter at most two the square is complete, so both conjectures follow immediately~\cite{mehta}. Our original graphs have diameter three. Searches of the literature, Mehta's repositories and the DeepMind collection~\cite{dm} located no earlier refutation of either target. Priority remains undetermined.
+DeLaVi\~na and Waller proved $\Ls+b\ge n+1$~\cite[Theorem~4]{dw}. Mehta observed that both bounds therefore hold when $G$ has diameter at most two, since its square is complete~\cite{mehta}. The two-port examples have diameter three.
 
-\paragraph{AI disclosure and acknowledgments.} The author supplied the peripheral average $65/41$ and its consequence for (184). OpenAI Codex assisted with the mathematical investigation, discovery of the constructions, development of the proofs, Lean formalization, computational experiments, literature search and preparation of the manuscript and figures. Lean and Nanoda checked the formal derivations. The problems originate in Ermelinda DeLaVi\~na's catalogue. An independent technical audit checked the two statements and the four certificates. Journal peer review is pending.
+\paragraph{Conclusion.} Dobzinski's earlier submission settles (185) for the catalogue. Our independent rediscovery gives a common witness for (184) and (185). The one-bridge variant reduces the witness order to 17 for (184) and 20 for both inequalities. The Lean proofs certify both failures on the shared 42-vertex graph. The least possible orders over all connected graphs remain open.
+
+\paragraph{AI disclosure and acknowledgments.} The author supplied the peripheral average $65/41$ and its consequence for (184). OpenAI Codex assisted with the mathematical investigation, independent rediscovery of the two-port family and development of the bridge variant, development of the proofs, Lean formalization, computational experiments, literature search and preparation of the manuscript and figures. Lean and Nanoda checked the formal derivations. The problems originate in Ermelinda DeLaVi\~na's catalogue. An independent technical audit checked the two statements and the four certificates. This preprint has not undergone independent journal peer review.
 
 \begin{thebibliography}{9}\footnotesize\setlength{\itemsep}{1pt}
-\bibitem{catalog} E.~DeLaVi\~na, \emph{Written on the Wall II: Conjectures of Graffiti.pc}, University of Houston--Downtown, entries 184--185. \href{https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/}{Official catalogue} (printed edition, pp.~107--108).
+\bibitem{catalog} E.~DeLaVi\~na, \emph{Written on the Wall II: Conjectures of Graffiti.pc}, University of Houston--Downtown, entries 184--185. \href{https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/}{Official catalogue} (printed statements, pp.~107--108; online catalogue updated 30 November 2026).
 \bibitem{dw} E.~DeLaVi\~na and B.~Waller, Spanning trees with many leaves and average distance, \emph{Electron. J. Combin.} \textbf{15} (2008), R33. \href{https://doi.org/10.37236/757}{doi:10.37236/757}.
 \bibitem{mehta} K.~Mehta, \emph{Why the diameter-two $L_s+b$ common wall cannot be crossed}, 12 August 2026. \href{https://github.com/Kuberwastaken/c5-k4/blob/main/results/expansion/wowii_173_wall.md}{Research note}.
-\bibitem{dm} Google DeepMind, \emph{Formal Conjectures}, \href{https://github.com/google-deepmind/formal-conjectures/tree/main/FormalConjectures/WrittenOnTheWallII}{WrittenOnTheWallII directory}.
 \end{thebibliography}
 \end{document}

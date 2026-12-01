@@ -16,5 +16,5 @@ preferred-citation:
       given-names: Mattia
       affiliation: University of Padova
   year: 2026
-  month: 11
-  notes: "Research preprint, 29 November 2026. Technical audit completed. Journal peer review pending."
+  month: 12
+  notes: "Research preprint revised 1 December 2026. The note acknowledges Yuval Dobzinski’s earlier submission for Conjecture 185 and gives smaller witnesses and Lean proofs of both refutations. Journal peer review pending."

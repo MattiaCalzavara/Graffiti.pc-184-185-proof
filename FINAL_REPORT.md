@@ -1,8 +1,10 @@
 # Final scientific and publication report
 
-**Mattia Calzavara · University of Padova · 29 November 2026**
+**Mattia Calzavara · University of Padova · 1 December 2026**
 
 The 29 November revision addresses both minor observations in the independent review. Section 3 identifies the equal-size assumption for its transmission formula and gives the asymmetric order-22 row sums. The Lean documentation states the fallback of the bounded maximum. [Review and response](REVIEW.md)
+
+The 30 November 2026 catalogue update lists Conjecture 185 as **closed, counterexample** and credits Yuval Dobzinski's submission of 25 November 2026. Working with OpenAI Codex, Dobzinski gave the same central K₆ with three satellite cliques, including the 42-vertex example. Calzavara independently rediscovered this family and showed that it also refutes Conjecture 184. The catalogue lists **184 as open, pending review** of Calzavara's submission of 30 November 2026. [Official catalogue, entries 184 and 185](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/)
 
 ## Scientific outcome
 
@@ -19,7 +21,9 @@ The two universal inequalities in *Written on the Wall II* are false. In the ori
 
 **Exact computational certificates.** The independent graph verifier read all four supplied edge lists. The 42-vertex graph has exactly 36 peripheral vertices, with row sum 65. The six central rows sum to 41 each. The comparisons with denominators cleared are 4428 < 4680 and 5166 < 5172. The 20-vertex bridge witness gives 1083 < 1106 and 1140 < 1144. Only the 42-vertex witness is formalized in Lean. [Certificate data](results/certificates.json)
 
-**Bounded exhaustive results.** The archived parameter searches establish first orders (22,42) within the original construction class and (17,20) within the one-bridge class. The earlier exhaustive census covers connected simple graphs of orders 2 through 8. Its 12,112 representatives satisfy both bounds. Finalization reused these records and ran the four witness verifications. Global minimality and priority remain unresolved. The literature search includes Mehta's and DeepMind's public materials. Limits of retrieval and prior collateral examples are documented in the audit. [Census](results/census.json) · [Source audit](results/source-audit.txt)
+**Bounded exhaustive results.** The archived parameter searches establish first orders (22,42) within the original construction class and (17,20) within the one-bridge class. The earlier exhaustive census covers connected simple graphs of orders 2 through 8. Its 12,112 representatives satisfy both bounds. Finalization reused these records and ran the four witness verifications. Global minimum orders remain unresolved. The literature search includes Mehta's and DeepMind's public materials. Limits of retrieval and prior collateral examples are documented in the audit. [Census](results/census.json) · [Source audit](results/source-audit.txt)
+
+The revised abstract, introduction, conclusion, website and citation materials credit Dobzinski. The official landing page dates the update to 30 November. The entry details follow the author’s reading of the register; the current comment table was unavailable for an independent download. The November audit retains its dated snapshot.
 
 ## Checks performed
 

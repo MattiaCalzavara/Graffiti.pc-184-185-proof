@@ -2,9 +2,11 @@
 
 [![Reserved Zenodo DOI 10.5281/zenodo.24659187](docs/doi.svg)](https://doi.org/10.5281/zenodo.24659187)
 
-**Mattia Calzavara · University of Padova · 29 November 2026**
+**Mattia Calzavara · University of Padova · 1 December 2026**
 
 Research preprint. The 29 November technical audit is complete. Journal peer review is pending. [Paper (PDF)](paper/Calzavara_Graffiti_pc_184-185_Counterexamples.pdf) · [LaTeX source](paper/note.tex) · [arXiv source archive](docs/arxiv-source.tar.gz) · [Verification transcript](results/lean-nanoda.txt)
+
+The 30 November 2026 catalogue update lists Conjecture 185 as **closed, counterexample** and credits Yuval Dobzinski's submission of 25 November 2026. Working with OpenAI Codex, Dobzinski gave the same central K₆ with three satellite cliques, including the 42-vertex example. Calzavara independently rediscovered this family and showed that it also refutes Conjecture 184. The catalogue lists **184 as open, pending review** of Calzavara's submission of 30 November 2026. [Official catalogue, entries 184 and 185](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/)
 
 ## The two statements
 
@@ -28,7 +30,7 @@ Attach three disjoint outer cliques of size s to a central six-clique. Split eac
 | 20 | 7, 4, 4 | One bridge | −23/361 | −1/95 | Paper, Python |
 | 17 | 6, 3, 3 | One bridge | −1/64 | 3/68 | Paper, Python |
 
-Margins are left side minus right side. The paper proves the formulas for arbitrary nonempty splits and the bridge variant. Exact parameter enumeration gives smallest orders (22,42) and (17,20) within the two respective classes. A prior exhaustive census covered all 12,112 connected simple graphs of orders 2–8 up to isomorphism, with no violations. Global minimum orders and priority remain undetermined. [Edge lists](counterexamples/) · [Exact certificates](results/certificates.json) · [Class search](results/sizes.json) · [Census](results/census.json)
+Margins are left side minus right side. The paper proves the formulas for arbitrary nonempty splits and the bridge variant. Exact parameter enumeration gives smallest orders (22,42) and (17,20) within the two respective classes. A prior exhaustive census covered all 12,112 connected simple graphs of orders 2–8 up to isomorphism, with no violations. Global minimum orders remain undetermined. [Edge lists](counterexamples/) · [Exact certificates](results/certificates.json) · [Class search](results/sizes.json) · [Census](results/census.json)
 
 [Independent technical review and response](REVIEW.md)
 
@@ -80,8 +82,8 @@ Run python3 -B computational/check_site.py to check response bodies and internal
 - K. Mehta. Diameter-two reduction for the leaf and bipartite bounds, 12 August 2026. [Research note](https://github.com/Kuberwastaken/c5-k4/blob/main/results/expansion/wowii_173_wall.md)
 - Google DeepMind. Formal Conjectures, WrittenOnTheWallII collection. [Directory](https://github.com/google-deepmind/formal-conjectures/tree/main/FormalConjectures/WrittenOnTheWallII) · [Source and priority audit](results/source-audit.txt)
 
-The author supplied the peripheral average 65/41 and its implication for 184. OpenAI Codex assisted in the mathematical investigation, discovery of the constructions, development of the proofs, Lean formalization, computational experiments, literature search, and preparation of the manuscript and figures. Lean and Nanoda checked the formal derivations.
+The author supplied the peripheral average 65/41 and its implication for 184. OpenAI Codex assisted in the mathematical investigation, independent rediscovery of the two-port family and development of the bridge variant, development of the proofs, Lean formalization, computational experiments, literature search, and preparation of the manuscript and figures. Lean and Nanoda checked the formal derivations.
 
-**Citation.** Calzavara, Mattia (2026). *A common family of counterexamples to Graffiti.pc Conjectures 184 and 185*. Research preprint, University of Padova, revised 29 November 2026. [DOI 10.5281/zenodo.24659187](https://doi.org/10.5281/zenodo.24659187) (reserved; Zenodo publication pending). Machine-readable citation metadata accompany the note. [CITATION.cff](CITATION.cff)
+**Citation.** Calzavara, Mattia (2026). *A common family of counterexamples to Graffiti.pc Conjectures 184 and 185*. Research preprint, University of Padova, revised 1 December 2026. [DOI 10.5281/zenodo.24659187](https://doi.org/10.5281/zenodo.24659187) (reserved; Zenodo publication pending). Machine-readable citation metadata accompany the note. [CITATION.cff](CITATION.cff)
 
 **License.** The repository follows the MIT license of the preceding Graffiti.pc 183 proof. The finite-graph infrastructure adapts Calzavara's MIT-licensed sources at revision 6e20d7d0884d85f671de4030c2672bb865f61e1f. The notice is preserved in LICENSE and the adapted modules. [License](LICENSE) · [Upstream source](https://github.com/MattiaCalzavara/Graffiti.pc-183-proof/tree/6e20d7d0884d85f671de4030c2672bb865f61e1f)
